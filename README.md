@@ -2,6 +2,11 @@
 
 this is my sprint 9 track a frontend project for prodesk it internship where i upgraded my sprint 8 cine-stream react app into nextjs 15 app router with server side rendering and seo metadata
 
+## live demo
+
+live url: https://prodesk-sprint-9-jade.vercel.app
+github repo: https://github.com/harsh-vardhan-tech/prodesk-sprint-9
+
 ## what this project does
 
 when you open the home page nextjs fetches popular movies directly on the server before sending the html to the browser so search engines can read it easily you can search movies with debounce filter by mood save favorites in localstorage scroll down to load more movies and click any movie card to open its own dynamic server rendered page with custom title and description tags

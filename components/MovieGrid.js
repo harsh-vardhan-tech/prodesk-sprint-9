@@ -1,5 +1,3 @@
-"use client";
-
 import { Film, Loader2 } from 'lucide-react';
 import { MovieCard } from '@/components/MovieCard';
 

@@ -41,3 +41,8 @@ how to use generatemetadata in app movie id page js to dynamically change page t
 Prompt 9
 
 check my full project for bugs and lint issues and make sure npm run build passes cleanly with no console errors
+
+
+Prompt 10
+
+add simple tests in vitest for server fetch dynamic metadata search and favorites so npm test passes and remove extra use client from movie grid
